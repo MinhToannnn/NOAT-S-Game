@@ -1,0 +1,7 @@
+/* css/main.css - tổng hợp tất cả */
+
+@import url('base.css');
+@import url('layout.css');
+@import url('header.css');
+@import url('games.css');
+@import url('footer.css');

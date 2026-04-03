@@ -1,0 +1,18 @@
+/* css/layout.css */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 140px 0 120px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+    padding: 100px 0 80px;
+    }
+}

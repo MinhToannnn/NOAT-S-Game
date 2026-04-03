@@ -1,0 +1,224 @@
+:root {
+    --primary: #ff8fab;
+    --primary-dark: #f06292;
+    --primary-light: #ffc8dd;
+    --gradient: linear-gradient(135deg, #ffd1dc 0%, #ffc8dd 50%, #ff9ebc 100%);
+    --dark: #2d1b24;                  /* giữ tạm để tương thích, nhưng sẽ ít dùng */
+    --dark-80: #3f2a35;
+    --light: #fff5f8;
+    --gray: #ae859d;
+    --success: #32e47a;
+    --error: #cabc25;
+    --card: rgba(255, 245, 248, 0.92);
+    --shadow: 0 8px 24px rgba(255, 105, 180, 0.22);
+}
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(to bottom, #fff5f8, #ffe4ec);
+    color: var(--text);
+    min-height: 100vh;
+    text-align: center;
+}
+
+.game-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #f06292;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    text-shadow: 0 3px 12px rgba(255, 105, 180, 0.3);
+    letter-spacing: 1px;
+}
+
+.level-title {
+    color: #6d4a5c;
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin: 12px 0 45px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+#game {
+    margin-left: 15% ;
+    margin-right: 15%;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    box-shadow: var(--shadow);
+    padding: 40px 30px;
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--card-border);
+}
+
+  /* ── Word rows & inputs ─────────────────────────────────────── */
+.word-row {
+    display: flex;
+    align-items: center;
+    margin: 28px 0;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 16px 20px;
+    border-radius: 16px;
+    background: rgba(255, 240, 245, 0.6);
+}
+
+.number {
+    min-width: 65px;
+    text-align: right;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #ff8fab;
+}
+
+.letter-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+input[type="text"] {
+    width: 58px;
+    height: 58px;
+    font-size: 2.1rem;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 16px;
+    text-transform: uppercase;
+    transition: all 0.25s ease;
+    background: white;
+    color: #4a2c3b;
+    border: 2.5px solid rgba(255, 140, 180, 0.35);
+}
+
+input.fixed,
+input.hint {
+    background: rgba(255, 140, 180, 0.22);
+    border-color: #ff8fab;
+    color: #ff8fab;
+    cursor: not-allowed;
+}
+
+input:not(.fixed):not(.hint):focus {
+    border-color: #ff8fab;
+    box-shadow: 0 0 0 5px rgba(255, 140, 180, 0.35);
+    background: white;
+    outline: none;
+    
+}
+
+input.correct {
+    border-color: var(--success) !important;
+    background: rgba(167, 230, 215, 0.28) !important;
+    animation: correctPulse 0.6s;
+}
+
+input.wrong {
+    border-color: var(--error) !important;
+    background: rgba(255, 154, 162, 0.28) !important;
+}
+
+@keyframes correctPulse {
+    0% {
+    transform: scale(1);
+    }
+    50% {
+    transform: scale(1.14);
+    }
+    100% {
+    transform: scale(1);
+    }
+}
+
+  /* ── Hint & Controls ────────────────────────────────────────── */
+.hint-text {
+    color: #cbd5e1;
+    font-style: italic;
+    font-size: 1.25rem;
+    min-width: 210px;
+    text-align: left;
+    padding-left: 14px;
+}
+
+.controls {
+    margin: 55px 0 35px;
+    text-align: center;
+}
+
+.btn {
+    background: #ff8fab;
+    box-shadow: 0 8px 22px rgba(255, 105, 180, 0.45);
+    color: white;
+    border: none;
+    padding: 17px 52px;
+    font-size: 1.32rem;
+    font-weight: 600;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: all 0.32s;
+    margin: 0 20px;
+    
+}
+
+.btn:hover {
+    background: #f06292;
+    box-shadow: 0 16px 32px rgba(240, 98, 146, 0.65);
+    transform: translateY(-5px);
+}
+
+#message {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin: 45px 0;
+    min-height: 65px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.success {
+    color: var(--success);
+}
+
+.error {
+    color: var(--error);
+}
+
+  /* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 768px) {
+    h1 {
+    font-size: 2.3rem;
+    }
+
+.level-title {
+    font-size: 1.6rem;
+    }
+
+input[type="text"] {
+    width: 52px;
+    height: 52px;
+    font-size: 1.9rem;
+}
+
+    .word-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    }
+
+    .hint-text {
+    padding-left: 75px;
+    }
+
+    .btn {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    }
+}

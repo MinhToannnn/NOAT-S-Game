@@ -1,0 +1,329 @@
+/* css/header.css - Header đen, dark theme */
+
+.main-header {
+    background: linear-gradient(to bottom, #f3c4d2, #ffe4ec);
+    box-shadow: 0 2px 10px rgba(255, 140, 180, 0.25);
+    border-bottom: 1px solid rgba(255, 140, 180, 0.22);
+}
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo-link {
+    display: block;
+    line-height: 0;
+}
+
+.logo {
+    width: 250px;
+    height: auto;
+    margin-left: -100px;
+}
+
+/* Navigation */
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    color: #6d4a5c;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.08rem;
+    transition: color 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ff8fab;
+}
+
+/* Auth buttons */
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.btn-login,
+.btn-register {
+    padding: 9px 22px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-login {
+    background: var(--gradient);
+    color: white;
+    box-shadow: 0 4px 16px rgba(255, 105, 180, 0.35);
+}
+
+.btn-login:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px rgba(240, 98, 146, 0.55);
+}
+
+.btn-register {
+    background: transparent;               /* trong suốt */
+    color: #ff8fab;
+    border: 2px solid #ff8fab;
+    box-shadow: 0 0 12px rgba(255, 140, 180, 0.3);
+}
+
+.btn-register:hover {
+    background: #ff8fab;
+    color: white;
+    box-shadow: 0 4px 20px rgba(240, 98, 146, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .header-inner {
+        flex-direction: column;
+        gap: 14px;
+        padding: 10px 20px;
+    }
+
+    .main-nav {
+        flex-direction: column;
+        gap: 18px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .auth-buttons {
+        justify-content: center;
+        width: 100%;
+        gap: 14px;
+    }
+
+    .logo {
+        width: 170px;
+    }
+
+    .main-header {
+        padding: 10px 0;
+    }
+}
+/* === User profile sau đăng nhập === */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 16px;
+    background: rgba(255, 240, 245, 0.7);
+    border-radius: 50px;
+    border: 1px solid #ff8fab;
+    color: #6d4a5c;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.user-profile:hover {
+    background: rgba(255, 240, 245, 1);
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.25);
+}
+
+.user-icon {
+    font-size: 1.4rem;
+}
+
+.user-name strong {
+    color: #f06292;
+    font-weight: 700;
+}
+
+/* === Nút Đăng xuất - giống nút Đăng nhập === */
+.btn-logout {
+    padding: 9px 26px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background: #ff8fab;
+    color: white !important;
+    box-shadow: 0 4px 16px rgba(255, 105, 180, 0.35);
+}
+
+.btn-logout:hover {
+    background: #f06292;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(240, 98, 146, 0.55);
+    color: white !important;
+}
+
+/* === Phần hiển thị người dùng sau đăng nhập === */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 18px;
+    background: rgba(255, 240, 245, 0.75);
+    border-radius: 50px;
+    border: 1px solid #ff8fab;
+    color: #6d4a5c;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.user-profile:hover {
+    background: rgba(255, 240, 245, 1);
+    box-shadow: 0 4px 16px rgba(255, 105, 180, 0.3);
+    transform: translateY(-1px);
+}
+
+.user-icon {
+    font-size: 1.5rem;
+    color: #f06292;
+}
+
+.user-name strong {
+    color: #f06292;
+    font-weight: 700;
+}
+
+/* === Nút Đăng xuất - thiết kế giống hệt nút Đăng nhập === */
+.btn-logout {
+    display: inline-block;
+    padding: 10px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    color: white !important;
+    background: #ff8fab;
+    box-shadow: 0 4px 16px rgba(255, 105, 180, 0.35);
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background: #f06292;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(240, 98, 146, 0.55);
+    color: white !important;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .auth-buttons {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .user-profile {
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .btn-logout {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* === Phần hiển thị tên + sao (đã đăng nhập) === */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 20px;
+    background: rgba(255, 240, 245, 0.75);
+    border-radius: 50px;
+    border: 1px solid #ff8fab;
+    color: #6d4a5c;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.user-profile:hover {
+    background: rgba(255, 240, 245, 1);
+    box-shadow: 0 4px 16px rgba(255, 105, 180, 0.3);
+    transform: translateY(-1px);
+}
+
+.user-icon {
+    font-size: 1.5rem;
+    color: #f06292;
+}
+
+.user-name strong {
+    color: #f06292;
+    font-weight: 700;
+}
+
+.user-stars {
+    background: rgba(255, 215, 0, 0.2);
+    padding: 4px 12px;
+    border-radius: 30px;
+    color: #d4a017;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* === Nút Đăng xuất - giống hệt nút Đăng nhập === */
+.btn-logout {
+    padding: 10px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    color: white !important;
+    background: #ff8fab !important;
+    box-shadow: 0 4px 16px rgba(255, 105, 180, 0.35) !important;
+    transition: all 0.3s ease !important;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background: #f06292 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 24px rgba(240, 98, 146, 0.55) !important;
+    color: white !important;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .auth-buttons {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .user-profile {
+        justify-content: center;
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    
+    .btn-logout {
+        width: 100%;
+        text-align: center;
+    }
+}

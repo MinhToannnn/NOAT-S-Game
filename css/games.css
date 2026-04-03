@@ -1,0 +1,91 @@
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 32px;
+    padding: 60px 0;
+}
+
+.game-card {
+    position: relative;
+    height: 420px;                    /* cao hơn tí cho dramatic */
+    border-radius: 24px;
+    overflow: hidden;
+    background: var(--card-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgba(255, 182, 193, 0.4);
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    cursor: pointer;
+}
+
+.game-card:hover {
+    transform: translateY(-16px) scale(1.04) rotate(1.5deg); /* playful tilt */
+    box-shadow: 0 24px 48px rgba(255, 105, 180, 0.35);
+}
+
+.card-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255, 182, 193, 0.25), transparent 60%);
+    opacity: 0.7;
+    transition: opacity 0.5s ease;
+}
+
+.game-card:hover .card-bg {
+    opacity: 1;
+}
+
+.card-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    padding: 40px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.skill-icon {
+    font-size: 5.5rem;
+    margin-bottom: 16px;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.15));
+    transition: transform 0.4s ease;
+}
+
+.game-card:hover .skill-icon {
+    transform: scale(1.15) rotate(10deg);
+}
+
+.skill-name {
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+    color: var(--primary-dark);
+    text-shadow: 0 2px 8px rgba(255, 105, 180, 0.3);
+}
+
+.skill-desc {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #5c3e4e;
+    opacity: 0.9;
+}
+
+.start-btn {
+    align-self: flex-start;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #ff9ebc, #f06292);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(240, 98, 146, 0.4);
+    transition: all 0.35s ease;
+}
+
+.start-btn:hover {
+    transform: translateY(-4px) scale(1.08);
+    box-shadow: 0 16px 36px rgba(240, 98, 146, 0.6);
+}

@@ -1,0 +1,38 @@
+/* css/base.css */
+
+:root {
+    --primary: #ff8fab;
+    --primary-dark: #f06292;
+    --primary-light: #ffc8dd;
+    --gradient: linear-gradient(135deg, #ffd1dc 0%, #ffc8dd 50%, #ff9ebc 100%);
+    --dark: #2d1b24;                  /* giữ tạm để tương thích, nhưng sẽ ít dùng */
+    --dark-80: #3f2a35;
+    --light: #fff5f8;
+    --gray: #a0788f;
+    --success: #a7e6d7;
+    --error: #ff9aa2;
+    --card: rgba(255, 245, 248, 0.92);
+    --shadow: 0 8px 24px rgba(255, 105, 180, 0.22);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: var(--dark);
+    color: var(--light);
+    background: var(--gradient);
+    color: #4a2c3b;
+    background-image: 
+    radial-gradient(circle at 15% 50%, rgba(255, 209, 220, 0.35) 0%, transparent 30%),
+    radial-gradient(circle at 85% 30%, rgba(255, 140, 180, 0.28) 0%, transparent 40%);
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}

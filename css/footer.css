@@ -1,0 +1,19 @@
+/* css/footer.css */
+
+.footer {
+    background: var(--dark-80);
+    border-top: 1px solid rgba(0, 212, 255, 0.15);
+    padding: 40px 0 30px;
+    text-align: center;
+    color: var(--gray);
+    font-size: 0.95rem;
+}
+
+.footer p {
+    margin: 8px 0;
+}
+
+.footer p:first-child {
+    color: white;
+    font-weight: 500;
+  }
